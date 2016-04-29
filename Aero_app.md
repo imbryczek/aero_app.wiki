@@ -1,0 +1,1 @@
+Zadaniem jest opracowanie i implementacja aplikacji przeznaczonej do przechwytywania okien w stylu Aero i zapisywaniem ich w formacie PNG z opcją przezroczystości. Automatyczne wykrywanie uruchomionych okien - wyświetla się lista. Wybrane z listy zrzuty możemy zapisać do takich formatów jak PNG, JPG, GIF, BMP oraz PDF.
