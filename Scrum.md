@@ -3,7 +3,7 @@ W naszym projekcie będziemy korzystać z metodyki Scrum. Jest to pewien sposób
 Podstawowe pojęcia związane z metodyką Scrum to:
 ***
 
-**sprint** - przebieg czasowy, po którym zespół oddaje gotową wersję produktu. W wypadku aplikacji aero_app jeden sprint będzie trwał jeden tydzień roboczy.
+**sprint** - przebieg czasowy, po którym zespół oddaje gotową wersję produktu (przyrost). W wypadku aplikacji aero_app jeden sprint będzie trwał jeden tydzień roboczy.
 ***
 
 **product backlog** - rejestr produktu, opisujący co powinno znaleźć się w końcowej wersji
