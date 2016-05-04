@@ -1,6 +1,8 @@
 W naszym projekcie będziemy korzystać z metodyki Scrum. Jest to pewien sposób organizacji pracy, ułatwiający osiągnięcie zamierzonego celu.
 
 Podstawowe pojęcia związane z metodyką Scrum to:
+***
+
 **sprint** - przebieg czasowy, po którym zespół oddaje gotową wersję produktu. W wypadku aplikacji aero_app jeden sprint będzie trwał jeden tydzień roboczy.
 ***
 
